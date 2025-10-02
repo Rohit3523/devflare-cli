@@ -1,8 +1,7 @@
 {
     "name": "devflare-cli",
     "version": "1.0.0",
-    "main": "index.js",
-    "type": "module",
+    "main": "index.ts",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1"
     },
@@ -12,14 +11,22 @@
     "description": "",
     "dependencies": {
         "chalk": "^5.6.2",
+        "cloudflare": "^5.1.0",
         "degit": "^2.8.4",
         "execa": "^9.6.0",
+        "form-data": "^4.0.4",
         "inquirer": "^12.9.6",
         "node-fetch": "^3.3.2",
         "random-string": "^0.2.0",
         "wrangler": "^4.40.3"
     },
     "bin": {
-        "devflare": "./index.js"
+        "devflare": "./dist/index.js"
+    },
+    "devDependencies": {
+        "@types/degit": "^2.8.6",
+        "@types/random-string": "^0.2.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
     }
 }
